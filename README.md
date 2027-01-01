@@ -247,6 +247,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0923-super-egg-drop](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0923-super-egg-drop) |
 | [1023-time-based-key-value-store](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1023-time-based-key-value-store) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1352-maximum-profit-in-job-scheduling](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1352-maximum-profit-in-job-scheduling) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1612-avoid-flood-in-the-city](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1612-avoid-flood-in-the-city) |
@@ -503,6 +504,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0796-reaching-points](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0796-reaching-points) |
 | [0912-random-pick-with-weight](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0912-random-pick-with-weight) |
 | [0923-super-egg-drop](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0923-super-egg-drop) |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -753,9 +755,30 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/0022-generate-parentheses) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/tushargoyalbtp/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
